@@ -12,14 +12,14 @@ I built the frontend of the client’s fund operations platform from scratch, ow
 
 One of those tools was a same-day wire approval app that replaced Python scripts, manual emails and counterparty-specific files. I architected and built its frontend and coordinated the work of 3 engineers and a designer. We went from specification to production in **5 months**.
 
-I also took our first self-service product for financial advisers from UX research and prototyping to a limited production release. The embedded investment products I built enabled revenue-generating partnerships, including one with a Nordic benefits platform serving **100K+ active users across 200+ organisations**.
+I also took Njorda's first self-service product for financial advisers from UX research and prototyping to a limited production release. The embedded investment products I built enabled revenue-generating partnerships, including one with a Nordic benefits platform serving **100K+ active users across 200+ organisations**.
 
 Earlier in my career, I built creative editing features used in a Cannes Titanium Lion-winning advertising campaign that generated **130K+ personalised videos**.
 
 I enjoy working on problems where the solution isn’t obvious, understanding how people work, exploring different approaches and taking ideas through to production. More recently, AI-native engineering has become part of how I build products, from research and prototyping to implementation and testing.
 
 
-#### Previously 💼 worked at  <img align="absmiddle" src="https://assets.demo.akde.dev/github-profile/njorda.png" width="74" alt="Njorda" title="Njorda">&nbsp; <img align="absmiddle" src="https://assets.demo.akde.dev/github-profile/deltax.png" width="74" alt="DeltaX" title="DeltaX">
+#### Previously worked at  <img align="absmiddle" src="https://assets.demo.akde.dev/github-profile/njorda.png" width="74" alt="Njorda" title="Njorda">&nbsp; <img align="absmiddle" src="https://assets.demo.akde.dev/github-profile/deltax.png" width="74" alt="DeltaX" title="DeltaX">
 
 
 ## Selected Projects
