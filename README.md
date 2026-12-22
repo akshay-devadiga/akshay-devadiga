@@ -1,6 +1,6 @@
 <picture><source media="(prefers-reduced-motion: reduce) and (max-width: 640px)" srcset="https://assets.demo.akde.dev/github-profile/roles-small.png"><source media="(prefers-reduced-motion: reduce)" srcset="https://assets.demo.akde.dev/github-profile/roles.png"><source media="(max-width: 640px)" srcset="https://assets.demo.akde.dev/github-profile/roles-small.gif"><img src="https://assets.demo.akde.dev/github-profile/roles.gif" width="100%" alt="Senior Product Engineer &amp; Delivery Lead · AI-Native Engineering · 7+ years in FinTech and AdTech · 4+ years working remotely with global teams"></picture>
 
-<a href="https://akde.dev/"><img align="absmiddle" src="https://assets.demo.akde.dev/github-profile/web.png" width="19" alt="">&nbsp;Portfolio</a> &nbsp; <a href="https://www.linkedin.com/in/id-akshay-devadiga/"><img align="absmiddle" src="https://assets.demo.akde.dev/github-profile/linkedin.png" width="19" alt="" title="LinkedIn">&nbsp;LinkedIn</a> &nbsp; · &nbsp; [Selected Projects](#selected-projects)
+<a href="https://akde.dev/"><img align="absmiddle" src="https://assets.demo.akde.dev/github-profile/web.png" width="19" alt="">&nbsp;Portfolio</a> &nbsp; <a href="https://www.linkedin.com/in/id-akshay-devadiga/"><img align="absmiddle" src="https://assets.demo.akde.dev/github-profile/linkedin.png" width="19" alt="" title="LinkedIn">&nbsp;LinkedIn</a> &nbsp; &nbsp;[Selected Projects](#selected-projects)
 
 ## Overview
 
@@ -18,9 +18,7 @@ Earlier in my career, I built creative editing features used in a Cannes Titaniu
 
 I enjoy working on problems where the solution isn’t obvious, understanding how people work, exploring different approaches and taking ideas through to production. More recently, AI-native engineering has become part of how I build products, from research and prototyping to implementation and testing.
 
-
-#### Previously worked at  <img align="absmiddle" src="https://assets.demo.akde.dev/github-profile/njorda.png" width="74" alt="Njorda" title="Njorda">&nbsp; <img align="absmiddle" src="https://assets.demo.akde.dev/github-profile/deltax.png" width="74" alt="DeltaX" title="DeltaX">
-
+#### Previously worked at <img align="absmiddle" src="https://assets.demo.akde.dev/github-profile/njorda.png" width="74" alt="Njorda" title="Njorda">&nbsp; <img align="absmiddle" src="https://assets.demo.akde.dev/github-profile/deltax.png" width="74" alt="DeltaX" title="DeltaX">
 
 ## Selected Projects
 
@@ -33,7 +31,7 @@ No sign-up or setup required.
 
 [![Comparelane showing the live and staging versions of the Harbour Bean homepage side by side](https://assets.demo.akde.dev/github-profile/detail-preview.jpg)](https://comparelane.demo.akde.dev/#/sample/page/%2F)
 
-*In the **Harbour Bean demo**, the original homepage heading disappeared again in run three. [Run history](https://comparelane.demo.akde.dev/#/sample/history) shows how the issue changed across releases.*
+_In the **Harbour Bean demo**, the original homepage heading disappeared again in run three. [Run history](https://comparelane.demo.akde.dev/#/sample/history) shows how the issue changed across releases._
 
 **[Inspect the homepage regression](https://comparelane.demo.akde.dev/#/sample/page/%2F)** · [Compare your own websites](https://comparelane.demo.akde.dev/)
 
@@ -66,7 +64,7 @@ Comparelane tracks individual issues across runs. A weighted parity score summar
 ### 2. <img align="absmiddle" src="https://assets.demo.akde.dev/github-profile/interiorlanding.png" width="26" alt="PJP &amp; Associates" title="PJP &amp; Associates">&nbsp;[Interior Landing](https://interiorlanding.demo.akde.dev/en/)
 
 Leading the complete rebranding of PJP & Associates, a civil engineering-led construction firm, and developing its multilingual landing page. The website showcases residential, commercial, industrial and infrastructure projects through interactive case studies documenting each construction stage, filterable media galleries and project-specific client enquiry flows.
-*Visitors can start a WhatsApp enquiry with their project type already filled in.*
+_Visitors can start a WhatsApp enquiry with their project type already filled in._
 
 **[Follow a build from foundation to handover](https://interiorlanding.demo.akde.dev/en/#cases)** · [Explore the gallery](https://interiorlanding.demo.akde.dev/en/#work)
 
@@ -76,7 +74,7 @@ Leading the complete rebranding of PJP & Associates, a civil engineering-led con
 
 ## AI-native engineering
 
-I use AI for research, prototyping, UI/UX exploration, implementation and QA. I draw on [Matt Pocock’s AI Hero](https://www.aihero.dev/) for structured planning, agentic workflows and test-driven development.
+I use AI (Claude Code, Chatgpt for brainstorming) for research, prototyping, UI/UX exploration, implementation and QA. I draw on [Matt Pocock’s AI Hero](https://www.aihero.dev/) for structured planning, agentic workflows and test-driven development.
 
 <a name="engineering-skills"></a>
 
