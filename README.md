@@ -183,13 +183,13 @@ _As of 22&nbsp;December&nbsp;2026, I’m midway through AI Hero’s software pra
 <dl><dd>
 
 <img align="absmiddle" src="https://assets.demo.akde.dev/github-profile/trophy.svg" width="20" alt="">&nbsp;**Trainz** · [DeltaX&nbsp;HackDay&nbsp;2022](https://engineering.deltax.com/articles/2022-08/hackday-2022)  
-We prototyped an intern onboarding and training app in 24 hours using Vue.js and Node.js, allowing interns and mentors to track training progress together. Our team won the **Participants’ Choice Award** among 18 teams.
+Prototyped an intern onboarding and training app in 24 hours using Vue.js and Node.js, allowing interns and mentors to track training progress together. Our team won the **Participants’ Choice Award** among 18 teams.
 
 <img align="absmiddle" src="https://assets.demo.akde.dev/github-profile/time.svg" width="20" alt="">&nbsp;**Maestro** · [DeltaX&nbsp;HackDay&nbsp;2021](https://engineering.deltax.com/articles/2021-01/hackday-2021)  
-We built a Flock prototype that ranked daily tasks by importance, difficulty and estimated duration and gave users insights into their productivity.
+Experimented with a smarter way to manage daily tasks by building a Flock-integrated prototype that prioritised tasks by importance, difficulty and estimated duration, with insights into personal productivity.
 
 <img align="absmiddle" src="https://assets.demo.akde.dev/github-profile/net.svg" width="20" alt="">&nbsp;**Polyglot Microservices** · [DeltaX&nbsp;HackDay&nbsp;2020](https://engineering.deltax.com/articles/2020-01/hackday-2020)  
-We prototyped communication between services written in different languages using gRPC, HTTP/2 and Protocol Buffers.
+Explored a language-independent microservices architecture by prototyping communication between services using gRPC, HTTP/2 and Protocol Buffers.
 
 </dd></dl>
 
